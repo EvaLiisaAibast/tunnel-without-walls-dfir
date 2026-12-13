@@ -87,12 +87,14 @@ component from view:
   `dnsmasq.leases`, `root` history, `shadow`, `sysctl.conf`
 - `Nullincrevenge_partial.ko` — carved hidden kernel module (partial)
 
-### Large artifacts (Git LFS)
+### Large artifacts
 
-- `memdump.mem` — Lime memory dump (~4.3 GB)
-- `rockyou.txt` — wordlist for hash cracking (~140 MB)
+- `rockyou.txt` — wordlist for hash cracking (~140 MB, Git LFS)
 - `john.7z` — John the Ripper jumbo archive (password `x` inside; extract
-  with `7zr.exe`)
+  with `7zr.exe`, Git LFS)
+- `memdump.mem` — Lime memory dump (~4.3 GB). **Not committed**: exceeds
+  GitHub LFS's 2 GiB per-file limit. Kept locally; all derived Volatility
+  output is in this repo.
 
 ### Tools
 
@@ -128,7 +130,7 @@ python md5crypt.py        # sanity-check md5crypt implementation
 
 ## Notes
 
-- `memdump.mem` and `rockyou.txt` are tracked via **Git LFS** — a normal
-  `git clone` requires `git lfs` installed and sufficient LFS bandwidth.
+- `rockyou.txt` and `john.7z` are tracked via **Git LFS** — a normal
+  `git clone` requires `git lfs` installed.
 - `.venv/`, `__pycache__/`, and the extracted `john/` directory are
   git-ignored.
