@@ -1,0 +1,5 @@
+Volatility 3 Framework 2.28.2
+
+Offset	Module Name	Code Size	Taints	Load Arguments	File Output
+
+0xffffc0aa0040	Nullincrevenge	0x4000	OOT_MODULE,UNSIGNED_MODULE		N/A

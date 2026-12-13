@@ -1,0 +1,43 @@
+Volatility 3 Framework 2.28.2
+
+PageVAddr	PagePAddr	MappingAddr	Index	DumpSafe	Flags	Output File
+
+0xfc4084c87300	0x1321cc000	0x9b3386454bf8	0	True	active,lru,private,referenced,reported,slob_free,uptodate	N/A
+0xfc4084c87340	0x1321cd000	0x9b3386454bf8	1	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084c87380	0x1321ce000	0x9b3386454bf8	2	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084c873c0	0x1321cf000	0x9b3386454bf8	3	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084c87400	0x1321d0000	0x9b3386454bf8	4	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084c09440	0x130251000	0x9b3386454bf8	5	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084c09480	0x130252000	0x9b3386454bf8	6	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084c094c0	0x130253000	0x9b3386454bf8	7	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084c09500	0x130254000	0x9b3386454bf8	8	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084c09540	0x130255000	0x9b3386454bf8	9	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084c09580	0x130256000	0x9b3386454bf8	10	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084c095c0	0x130257000	0x9b3386454bf8	11	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084e9d600	0x13a758000	0x9b3386454bf8	12	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084ceccc0	0x133b33000	0x9b3386454bf8	13	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084e9d6c0	0x13a75b000	0x9b3386454bf8	14	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084e9d680	0x13a75a000	0x9b3386454bf8	15	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084db05c0	0x136c17000	0x9b3386454bf8	64	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084db0600	0x136c18000	0x9b3386454bf8	65	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084db0640	0x136c19000	0x9b3386454bf8	66	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084db0680	0x136c1a000	0x9b3386454bf8	67	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084ac9240	0x12b249000	0x9b3386454bf8	68	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084ac92c0	0x12b24b000	0x9b3386454bf8	69	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084ac9300	0x12b24c000	0x9b3386454bf8	70	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084ac9340	0x12b24d000	0x9b3386454bf8	71	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084ac9380	0x12b24e000	0x9b3386454bf8	72	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084ac93c0	0x12b24f000	0x9b3386454bf8	73	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084ac9400	0x12b250000	0x9b3386454bf8	74	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084ac9440	0x12b251000	0x9b3386454bf8	75	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084cc58c0	0x133163000	0x9b3386454bf8	76	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084cc5d40	0x133175000	0x9b3386454bf8	77	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084d17780	0x1345de000	0x9b3386454bf8	78	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084d17740	0x1345dd000	0x9b3386454bf8	79	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084887a80	0x1221ea000	0x9b3386454bf8	128	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084887ac0	0x1221eb000	0x9b3386454bf8	129	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084887b00	0x1221ec000	0x9b3386454bf8	130	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084887b40	0x1221ed000	0x9b3386454bf8	131	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084887b80	0x1221ee000	0x9b3386454bf8	132	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084887bc0	0x1221ef000	0x9b3386454bf8	133	True	active,lru,private,reported,slob_free,uptodate	N/A
+0xfc4084887c00	0x1221f0000	0x9b3386454bf8	134	True	active,lru,private,reported,slob_free,uptodate	N/A

@@ -1,0 +1,160 @@
+
+PID	PPID	COMM	ARGS
+
+1	0	systemd	/sbin/init
+2	0	kthreadd	[kthreadd]
+3	2	rcu_gp	[rcu_gp]
+4	2	rcu_par_gp	[rcu_par_gp]
+6	2	kworker/0:0H	[kworker/0:0H]
+7	2	kworker/u4:0	[kworker/u4:0]
+8	2	mm_percpu_wq	[mm_percpu_wq]
+9	2	rcu_tasks_rude_	[rcu_tasks_rude_]
+10	2	rcu_tasks_trace	[rcu_tasks_trace]
+11	2	ksoftirqd/0	[ksoftirqd/0]
+12	2	rcu_sched	[rcu_sched]
+13	2	migration/0	[migration/0]
+14	2	kworker/0:1	[kworker/0:1]
+15	2	cpuhp/0	[cpuhp/0]
+16	2	cpuhp/1	[cpuhp/1]
+17	2	migration/1	[migration/1]
+18	2	ksoftirqd/1	[ksoftirqd/1]
+20	2	kworker/1:0H	[kworker/1:0H]
+22	2	kworker/u4:1	[kworker/u4:1]
+23	2	kdevtmpfs	[kdevtmpfs]
+24	2	netns	[netns]
+25	2	kauditd	[kauditd]
+26	2	khungtaskd	[khungtaskd]
+27	2	oom_reaper	[oom_reaper]
+28	2	writeback	[writeback]
+29	2	kcompactd0	[kcompactd0]
+30	2	ksmd	[ksmd]
+31	2	khugepaged	[khugepaged]
+46	2	kworker/1:1	[kworker/1:1]
+50	2	kintegrityd	[kintegrityd]
+51	2	kblockd	[kblockd]
+52	2	blkcg_punt_bio	[blkcg_punt_bio]
+53	2	edac-poller	[edac-poller]
+54	2	devfreq_wq	[devfreq_wq]
+55	2	kworker/1:1H	[kworker/1:1H]
+56	2	kswapd0	[kswapd0]
+57	2	kthrotld	[kthrotld]
+58	2	irq/24-pciehp	[irq/24-pciehp]
+59	2	irq/25-pciehp	[irq/25-pciehp]
+60	2	irq/26-pciehp	[irq/26-pciehp]
+61	2	irq/27-pciehp	[irq/27-pciehp]
+62	2	irq/28-pciehp	[irq/28-pciehp]
+63	2	irq/29-pciehp	[irq/29-pciehp]
+64	2	irq/30-pciehp	[irq/30-pciehp]
+65	2	irq/31-pciehp	[irq/31-pciehp]
+66	2	irq/32-pciehp	[irq/32-pciehp]
+67	2	irq/33-pciehp	[irq/33-pciehp]
+68	2	irq/34-pciehp	[irq/34-pciehp]
+69	2	irq/35-pciehp	[irq/35-pciehp]
+70	2	irq/36-pciehp	[irq/36-pciehp]
+71	2	irq/37-pciehp	[irq/37-pciehp]
+72	2	irq/38-pciehp	[irq/38-pciehp]
+73	2	irq/39-pciehp	[irq/39-pciehp]
+74	2	irq/40-pciehp	[irq/40-pciehp]
+75	2	irq/41-pciehp	[irq/41-pciehp]
+76	2	irq/42-pciehp	[irq/42-pciehp]
+77	2	irq/43-pciehp	[irq/43-pciehp]
+78	2	irq/44-pciehp	[irq/44-pciehp]
+79	2	irq/45-pciehp	[irq/45-pciehp]
+80	2	irq/46-pciehp	[irq/46-pciehp]
+81	2	irq/47-pciehp	[irq/47-pciehp]
+82	2	irq/48-pciehp	[irq/48-pciehp]
+83	2	irq/49-pciehp	[irq/49-pciehp]
+84	2	irq/50-pciehp	[irq/50-pciehp]
+85	2	irq/51-pciehp	[irq/51-pciehp]
+86	2	irq/52-pciehp	[irq/52-pciehp]
+87	2	irq/53-pciehp	[irq/53-pciehp]
+88	2	irq/54-pciehp	[irq/54-pciehp]
+89	2	irq/55-pciehp	[irq/55-pciehp]
+90	2	acpi_thermal_pm	[acpi_thermal_pm]
+91	2	kworker/0:1H	[kworker/0:1H]
+92	2	ipv6_addrconf	[ipv6_addrconf]
+101	2	kstrp	[kstrp]
+104	2	zswap-shrink	[zswap-shrink]
+105	2	kworker/u5:0	[kworker/u5:0]
+149	2	kworker/1:2	[kworker/1:2]
+150	2	ata_sff	[ata_sff]
+151	2	scsi_eh_0	[scsi_eh_0]
+152	2	scsi_tmf_0	[scsi_tmf_0]
+153	2	scsi_eh_1	[scsi_eh_1]
+154	2	scsi_tmf_1	[scsi_tmf_1]
+156	2	kworker/u4:2	[kworker/u4:2]
+157	2	scsi_eh_2	[scsi_eh_2]
+158	2	scsi_tmf_2	[scsi_tmf_2]
+159	2	vmw_pvscsi_wq_2	[vmw_pvscsi_wq_2]
+160	2	kworker/u4:3	[kworker/u4:3]
+196	2	kworker/0:2	[kworker/0:2]
+197	2	jbd2/sda1-8	[jbd2/sda1-8]
+198	2	ext4-rsv-conver	[ext4-rsv-conver]
+232	1	systemd-journal	/lib/systemd/systemd-journald
+254	1	systemd-udevd	/lib/systemd/systemd-udevd
+289	1	systemd-timesyn	/lib/systemd/systemd-timesyncd
+295	1	VGAuthService	/usr/bin/VGAuthService
+296	1	vmtoolsd	/usr/bin/vmtoolsd
+347	2	cryptd	[cryptd]
+348	2	irq/16-vmwgfx	[irq/16-vmwgfx]
+350	1	cron	/usr/sbin/cron -f
+351	1	dbus-daemon	/usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+354	1	rsyslogd	/usr/sbin/rsyslogd -n -iNONE
+355	1	systemd-logind	/lib/systemd/systemd-logind
+356	2	ttm_swap	[ttm_swap]
+358	2	card0-crtc0	[card0-crtc0]
+359	2	card0-crtc1	[card0-crtc1]
+360	2	card0-crtc2	[card0-crtc2]
+361	2	card0-crtc3	[card0-crtc3]
+362	2	card0-crtc4	[card0-crtc4]
+366	2	card0-crtc5	[card0-crtc5]
+368	2	card0-crtc6	[card0-crtc6]
+370	2	card0-crtc7	[card0-crtc7]
+477	2	hwmon1	[hwmon1]
+558	1	agetty	/sbin/agetty -o -p -- \u --noclear tty1 linux
+559	1	containerd	/usr/bin/containerd
+560	1	sshd	sshd: /usr/sbin/ss
+569	1	dockerd	/usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+591	2	kworker/u4:4	[kworker/u4:4]
+905	1	containerd-shim	/usr/bin/containerd-shim-runc-v2 -namespace moby -id 0bbdb5d341b2b15cce6483e9b7bb7b7a89a6fe4d8369096ff069cb512a7091df -address /run/containerd/containerd.sock
+915	1	containerd-shim	/usr/bin/containerd-shim-runc-v2 -namespace moby -id 0602a6d717e4a215ecc50089729210e1c9873743b1ebee9f27b88dce7c23ec78 -address /run/containerd/containerd.sock
+917	1	containerd-shim	/usr/bin/containerd-shim-runc-v2 -namespace moby -id 5da021c06d0088765dcbab861db2e779f3736addcbda8932434c6177bf9ce2df -address /run/containerd/containerd.sock
+920	1	containerd-shim	/usr/bin/containerd-shim-runc-v2 -namespace moby -id 31cdc4c89622c43ab41bc6d61462bdd45ef4f609327b29c81fb1fd4ae808b230 -address /run/containerd/containerd.sock
+925	1	containerd-shim	/usr/bin/containerd-shim-runc-v2 -namespace moby -id 4df30417a844a82bb16fb981ec79868efd1ede1b40df973678c3f70f6170360b -address /run/containerd/containerd.sock
+929	1	containerd-shim	/usr/bin/containerd-shim-runc-v2 -namespace moby -id 12923aebd05213a4675106dd1658b89ef5559e7eea6b17d7a73dc22e9cfc92b8 -address /run/containerd/containerd.sock
+930	1	containerd-shim	/usr/bin/containerd-shim-runc-v2 -namespace moby -id 1cf37665ee90c544b71c7b2cfaa4f5b6715c98e54605dbcd0e1f656a5442c106 -address /run/containerd/containerd.sock
+962	1	containerd-shim	/usr/bin/containerd-shim-runc-v2 -namespace moby -id db40f208fb7e4f4bb94f994dcc979c0021798dc237ec74f2bc1092504400a5e6 -address /run/containerd/containerd.sock
+1088	930	synapse_sequenc	/bin/bash /usr/local/bin/synapse_sequencer.sh
+1095	905	synapse_sequenc	/bin/bash /usr/local/bin/synapse_sequencer.sh
+1096	915	synapse_sequenc	/bin/bash /usr/local/bin/synapse_sequencer.sh
+1109	925	synapse_sequenc	/bin/bash /usr/local/bin/synapse_sequencer.sh
+1116	929	synapse_sequenc	/bin/bash /usr/local/bin/synapse_sequencer.sh
+1125	917	synapse_sequenc	/bin/bash /usr/local/bin/synapse_sequencer.sh
+1132	920	synapse_sequenc	/bin/bash /usr/local/bin/synapse_sequencer.sh
+1149	962	synapse_sequenc	/bin/bash /usr/local/bin/synapse_sequencer.sh
+13585	560	sshd	sshd: werni [priv]  
+13588	1	systemd	/lib/systemd/systemd --user
+13589	13588	(sd-pam)	(sd-pam)
+13607	13585	sshd	sshd: werni@pts/0   
+13608	13607	bash	-bash
+13628	2	kworker/u4:6	[kworker/u4:6]
+13661	2	kworker/u4:7	[kworker/u4:7]
+13662	2	kworker/u4:8	[kworker/u4:8]
+20703	13608	su	su jm
+22714	20703	bash	bash
+38673	2	kworker/1:0	[kworker/1:0]
+38687	1	dnsmasq	/usr/sbin/dnsmasq -x /run/dnsmasq/dnsmasq.pid -u dnsmasq -7 /etc/dnsmasq.d,.dpkg-dist,.dpkg-old,.dpkg-new --local-service --trust-anchor=.,20326,8,2,E06D44B80B8F1D39A95C0B0D7C65D08458E880409BBC683457104237C7F8EC8D --trust-anchor=.,38696,8,2,683D2D0ACB8C9B712A1948B27F741219298D0A450D612C483AF444A4C0FB2B16
+38801	1	containerd-shim	/usr/bin/containerd-shim-runc-v2 -namespace moby -id d4759510b68a19bfd55ecb3675bcb3fe88ae0c4a648899ff944a34a234fef2cc -address /run/containerd/containerd.sock
+38825	38801	nginx	nginx: master process
+38855	38825	nginx	nginx: worker process
+38856	38825	nginx	nginx: worker process
+51125	2	kworker/0:0	[kworker/0:0]
+63386	1109	java	java -Xmx250m -Dfastqc.output_dir=results/ -XX:ParallelGCThreads=1 -Djava.awt.headless=true -cp /usr/share/java/fastqc.jar:/usr/share/java/commons-math3.jar:/usr/share/java/htsjdk.jar:/usr/share/java/jbzip2.jar uk.ac.babraham.FastQC.FastQCApplication 8h32m8yvt.fastq
+63432	1149	java	java -Xmx250m -Dfastqc.output_dir=results/ -XX:ParallelGCThreads=1 -Djava.awt.headless=true -cp /usr/share/java/fastqc.jar:/usr/share/java/commons-math3.jar:/usr/share/java/htsjdk.jar:/usr/share/java/jbzip2.jar uk.ac.babraham.FastQC.FastQCApplication 9qt8d7zl9.fastq
+63454	560	sshd	sshd: werni [priv]  
+63460	63454	sshd	sshd: werni@pts/1   
+63461	63460	bash	-bash
+63483	63461	sudo	sudo insmod /lime-5.10.0-35-amd64.ko path=/tmp/memdump.mem format=lime
+63500	63483	insmod	insmod /lime-5.10.0-35-amd64.ko path=/tmp/memdump.mem format=lime
+63499	1088	awk	-
+63498	1095	awk	-
